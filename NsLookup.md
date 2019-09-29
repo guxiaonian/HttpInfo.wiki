@@ -78,6 +78,16 @@
 
 数据键|数据类型|数据解释|
 ---|-----|---|
-totalTime|String||
-totalTime|String||
-totalTime|String||
+totalTime|String|总消耗时间|
+status|int|执行结果,200表示成功|
+localDns|JSONArray|本地DNS服务器|
+ip|String|具体IP|
+param|String|归属地|
+strategy|JSONArray|解析策略|
+strategyParam|String|策略内容|
+strategyAddress|String|域名|
+strategyStatus|int|结果，200表示成功|
+strategyTime|String|用时|
+strategyIp|JSONArray|IP地址|
+ip|String|具体IP|
+param|String|归属地|

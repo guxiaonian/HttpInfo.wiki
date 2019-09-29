@@ -26,6 +26,10 @@
 
 数据键|数据类型|数据解释|
 ---|-----|---|
-status|String||
-status|String||
-status|String||
+status|int|执行结果,200表示成功|
+totalTime|String|总消耗时间|
+traceRoute|JSONArray|扫描结果|
+ttl|int|生存时间|
+ip|String|IP地址|
+time|String|扫描时间|
+address|String|IP归属地|

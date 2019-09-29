@@ -16,3 +16,5 @@
 ## [PortScan信息](./PortScan)
 
 ## [TraceRoute信息](./TraceRoute)
+
+## [NsLookup信息](./NsLookup)

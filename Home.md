@@ -16,3 +16,17 @@
 
 </div>
 <br>
+
+# 调用方式
+
+```java
+  HttpModelHelper.getInstance()
+                .init(getApplicationContext())
+                .setChina(false)
+                .setModelLoader(new HttpNormalUrlLoader())
+                .setFactory()
+                .addAll()
+                .build()
+                .startAsync(httpListener);
+
+```

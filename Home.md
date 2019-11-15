@@ -10,10 +10,6 @@
 [![GitHub stars](https://img.shields.io/github/stars/guxiaonian/HttpInfo.svg)](https://github.com/guxiaonian/HttpInfo/stargazers)
 [![GitHub license](https://img.shields.io/github/license/guxiaonian/HttpInfo.svg)](http://www.apache.org/licenses/LICENSE-2.0)
 
-## APP体验
-
-![](./img/download.png)
-
 </div>
 <br>
 
